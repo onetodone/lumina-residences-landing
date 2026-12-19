@@ -1,6 +1,6 @@
 {
   "name": "@onetodone/lumina-residences-landing",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Portfolio marketing site for Lumina Residences, a fictional luxury residential complex, built with Next.js App Router, TypeScript, Tailwind CSS, shadcn/ui, and Motion.",
   "private": true,
   "author": {
