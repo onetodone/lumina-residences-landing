@@ -20,11 +20,12 @@ export function StructuredData() {
       '@type': 'Person',
       name: studioConfig.founder,
       url: studioConfig.linkedin,
-      sameAs: [studioConfig.linkedin, studioConfig.telegram],
+      sameAs: [studioConfig.linkedin, studioConfig.telegram, studioConfig.website],
       worksFor: {
         '@type': 'Organization',
         name: studioConfig.name,
-        url: studioConfig.telegram,
+        url: studioConfig.website,
+        sameAs: [studioConfig.telegram],
       },
     },
   }

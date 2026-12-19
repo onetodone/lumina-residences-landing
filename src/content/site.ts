@@ -16,6 +16,7 @@ export const studioConfig = {
   name: 'OneToDone',
   founder: 'Anton Holubeu',
   role: 'Web Developer Back-end, Front-end, and UI engineering studio',
+  website: 'https://onetodone.com',
   telegram: 'https://t.me/onetodone',
   linkedin: 'https://www.linkedin.com/in/anton-holubeu/',
 }

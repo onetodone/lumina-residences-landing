@@ -59,7 +59,7 @@ export function Footer() {
         <p className="text-muted-foreground border-border mt-10 border-t pt-6 text-xs">
           Lumina Residences is a fictional project — a front-end portfolio Case built by{' '}
           <a
-            href={studioConfig.telegram}
+            href={studioConfig.website}
             target="_blank"
             rel="noopener noreferrer"
             className="text-gold hover:text-foreground underline underline-offset-2 transition-colors duration-(--duration-fast)"
